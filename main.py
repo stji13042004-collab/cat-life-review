@@ -27,6 +27,7 @@ ENTRY = (
 def main() -> None:
     assert 1 <= len(ENTRY) <= 199
     assert ENTRY.strip()
+    assert "\n" not in ENTRY  # one line, as the bounty asks
     os.makedirs("/output", exist_ok=True)
     with open("/output/entry.txt", "w", encoding="utf-8") as handle:
         handle.write(ENTRY)
